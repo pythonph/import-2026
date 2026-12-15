@@ -101,16 +101,23 @@ main section, footer { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .crew dt { color: var(--gold); font-weight: 650; }
 .crew dd { margin: .25rem 0 0; color: var(--muted); }
 .recognition-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; margin-top: 1.6rem; }
+.recognition-groups > div { border-top: 1px solid var(--rule); padding-top: .8rem; }
 .recognition-groups h3, .sponsorship-people h3 { font-size: clamp(1.65rem, 3vw, 2.25rem); line-height: 1.1; }
-.recognition-groups .crew { grid-template-columns: 1fr; margin-top: 1rem; }
-.recognition-groups p { border-top: 1px solid var(--rule); padding-top: .8rem; color: var(--muted); }
+.recognition-groups p { max-inline-size: 48ch; color: var(--muted); }
 .recognition-groups p strong { color: var(--gold); }
+.sponsorship-continuation { display: block; margin-top: .35em; color: var(--muted); font-size: .5em; line-height: 1.1; }
+.fulfilment-heading-line { display: block; }
+.sponsorship-result { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 1.25rem 3rem; margin-top: 1.6rem; }
 .sponsorship-people { margin-top: 1.6rem; border-top: 1px solid var(--rule); padding-top: .8rem; }
-.sponsorship-people p { max-inline-size: none; color: var(--muted); }
+.sponsorship-people ul { max-inline-size: 72ch; margin: 1rem 0 0; padding-inline-start: 1.25rem; color: var(--muted); }
+.sponsorship-people li + li { margin-top: .4rem; }
 .sponsorship-people strong { color: var(--gold); }
-.sponsorship-achievement { max-inline-size: none; margin-top: 1.5rem; font: 700 clamp(2rem, 4vw, 3.5rem)/1.1 var(--display); }
-.sponsorship-achievement strong { color: var(--gold); font-size: clamp(3.5rem, 7vw, 6rem); white-space: nowrap; }
-.sponsorship-impact { max-inline-size: none; margin-top: 1.25rem; color: var(--muted); }
+.sponsorship-method { margin-top: 1.25rem; }
+.sponsorship-method h3 { font: 650 1rem/1.4 system-ui, sans-serif; }
+.sponsorship-method p { max-inline-size: 72ch; margin-top: .5rem; color: var(--muted); font-size: .9375rem; }
+.sponsorship-result .sponsorship-achievement { margin: 0; font: 700 clamp(1.75rem, 3vw, 2.5rem)/1.1 var(--display); }
+.sponsorship-achievement strong { display: block; margin-top: .1em; color: var(--gold); font-size: clamp(6rem, 13vw, 11rem); line-height: .9; white-space: nowrap; }
+.sponsorship-result .sponsorship-impact { max-inline-size: 48ch; margin: 0; color: var(--muted); }
 .sponsorship-impact strong { color: var(--paper); }
 footer { border-top: 1px solid var(--rule); }
 footer h2 { font-size: clamp(2.65rem, 5vw, 4rem); }
@@ -153,7 +160,7 @@ footer p a { color: var(--paper); }
 }
 
 @media (max-width: 46rem) {
-  .recognition-groups { grid-template-columns: 1fr; }
+  .recognition-groups, .sponsorship-result { grid-template-columns: 1fr; }
   .with-sidebar { grid-template-columns: 1fr; }
   .story .organizer-mark, .story .year-log li span { display: none; }
   .year-log li { grid-template-columns: 6rem minmax(0, 1fr); }
