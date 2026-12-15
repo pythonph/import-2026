@@ -119,6 +119,7 @@ main section, footer { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .sponsorship-achievement strong { display: block; margin-top: .1em; color: var(--gold); font-size: clamp(6rem, 13vw, 11rem); line-height: .9; white-space: nowrap; }
 .sponsorship-result .sponsorship-impact { max-inline-size: 48ch; margin: 0; color: var(--muted); }
 .sponsorship-impact strong { color: var(--paper); }
+.sponsorship-achievement > span { display: block; }
 .sponsorship-details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 3rem; margin-top: 1.6rem; }
 .sponsorship-details .sponsorship-people,
 .sponsorship-details .sponsorship-method { margin-top: 0; border-top: 1px solid var(--rule); padding-top: .8rem; }
