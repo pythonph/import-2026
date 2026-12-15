@@ -100,6 +100,13 @@ main section, footer { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .crew div { border-top: 1px solid var(--rule); padding-top: .8rem; }
 .crew dt { color: var(--gold); font-weight: 650; }
 .crew dd { margin: .25rem 0 0; color: var(--muted); }
+.sponsorship-people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2rem; margin-top: 1.6rem; }
+.sponsorship-people p { margin: 0; border-top: 1px solid var(--rule); padding-top: .8rem; color: var(--muted); }
+.sponsorship-people strong { color: var(--gold); }
+.sponsorship-achievement { max-inline-size: none; border-top: 1px solid var(--rule); padding-top: 1rem; margin-top: 1.5rem; }
+.sponsorship-achievement strong { color: var(--gold); font: 700 clamp(2rem, 4vw, 3rem)/1 var(--display); white-space: nowrap; }
+.sponsorship-impact { max-inline-size: none; margin-top: 1.25rem; color: var(--muted); }
+.sponsorship-impact strong { color: var(--paper); }
 footer { border-top: 1px solid var(--rule); }
 footer h2 { font-size: clamp(2.65rem, 5vw, 4rem); }
 footer p { color: var(--muted); }
@@ -141,6 +148,7 @@ footer p a { color: var(--paper); }
 }
 
 @media (max-width: 46rem) {
+  .sponsorship-people { grid-template-columns: 1fr; }
   .with-sidebar { grid-template-columns: 1fr; }
   .story .organizer-mark, .story .year-log li span { display: none; }
   .year-log li { grid-template-columns: 6rem minmax(0, 1fr); }
