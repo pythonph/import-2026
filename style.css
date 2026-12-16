@@ -104,6 +104,11 @@ main section, footer { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .conference-stats div { border-color: var(--rule-on-light); }
 .conference-stats strong { color: var(--ink); }
 .pythonasia-recap .crew { gap: 1rem 2rem; }
+.pythonasia-recap dl.program-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.pythonasia-recap dl.program-metrics div { display: flex; flex-direction: column; align-items: start; justify-content: start; gap: .5rem; }
+.pythonasia-recap dl.program-metrics dt { order: 1; font-size: .9375rem; line-height: 1.3; }
+.pythonasia-recap dl.program-metrics dd { margin: 0; }
+.pythonasia-recap dl.program-metrics strong { color: var(--gold); font: 700 clamp(3.5rem, 8vw, 6rem)/.95 var(--display); }
 .committee-name, .crew dd.committee-name { color: var(--gold); }
 #pythonasia-crew .crew dd.committee-name { color: var(--paper); }
 .sponsorship-result { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 1.25rem 3rem; margin-top: 1.6rem; }
@@ -119,7 +124,7 @@ main section, footer { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .community-photo-grid a { display: flex; min-width: 0; min-height: 0; justify-content: center; }
 .community-photo-grid img { display: block; width: 100%; height: auto; object-fit: contain; }
 .community-photo-caption { max-inline-size: none; color: var(--muted); }
-.story .community-photos .wrap { display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; max-height: calc(100svh - 7rem - env(safe-area-inset-bottom)); }
+.story .community-photos .wrap { display: grid; grid-template-rows: auto auto auto minmax(0, 1fr) auto; max-height: calc(100svh - 7rem - env(safe-area-inset-bottom)); }
 .story .community-photos .community-photo-grid { min-height: 0; }
 .story .community-photos .community-photo-grid img { min-height: 0; max-height: 100%; }
 @media (orientation: portrait) {
@@ -338,4 +343,68 @@ footer p a { color: var(--paper); }
   .story #pythonasia-crew .wrap { row-gap: .25rem; }
   .story #pythonasia-crew .crew { font-size: .8125rem; line-height: 1.2; }
   .story #pythonasia-crew .committee-impact { font-size: .8125rem; line-height: 1.2; }
+}
+
+.pythonasia-recap .recap-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; max-inline-size: none; margin-block: 1.25rem 0; }
+.pythonasia-recap .recap-metrics div { display: flex; flex-direction: column; align-items: start; justify-content: space-between; gap: .35rem; padding-top: .5rem; }
+.pythonasia-recap .recap-metrics dt { font-size: .875rem; line-height: 1.3; }
+.pythonasia-recap .recap-metrics dd { margin: 0; }
+.pythonasia-recap .recap-metrics strong { font-size: clamp(2rem, 4vw, 3.5rem); white-space: nowrap; }
+.feedback-note { color: #485570; font: .75rem/1.4 var(--mono); }
+.conference-acknowledgments { font-size: .9375rem; line-height: 1.4; }
+.conference-acknowledgments p { margin-top: .5rem; }
+.community-photo-subtitle { margin-top: .5rem; color: var(--gold); font-size: clamp(1rem, 2vw, 1.4rem); line-height: 1.2; }
+.community-photo-caption p { max-inline-size: none; margin: 0; }
+.community-photo-caption p + p { margin-top: .4rem; }
+
+@media (max-width: 46rem) {
+  .story .pythonasia-recap .recap-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem 1rem; }
+  .story .pythonasia-recap .recap-metrics div { display: flex; }
+  .story .pythonasia-recap .recap-metrics strong { font-size: clamp(2rem, 6vw, 3rem); }
+  .story :is(#pythonasia, #pythonasia-standouts, #pythonasia-standouts-more) .wrap { width: calc(100% - 2rem); font-size: .875rem; line-height: 1.4; }
+  .story #pythonasia.pythonasia-recap .wrap { width: calc(100% - 2rem); font-size: .875rem; line-height: 1.4; }
+  .story #pythonasia-crew .wrap { font-size: .875rem; line-height: 1.3; }
+  .story .pythonasia-recap .conference-acknowledgments { font-size: .8125rem; line-height: 1.4; }
+}
+
+@media (max-height: 30rem) and (orientation: landscape) {
+  .story .pythonasia-recap .recap-metrics { grid-column: 1 / -1; margin-top: .5rem; }
+  .story .pythonasia-recap .recap-metrics strong { font-size: 2rem; }
+  .story .pythonasia-recap .feedback-note,
+  .story .pythonasia-recap .conference-acknowledgments { grid-column: 1 / -1; }
+  .story .community-photos .community-photo-subtitle { font-size: 1rem; margin-top: .35rem; }
+  .story .community-photos .community-photo-caption { font-size: .75rem; line-height: 1.2; }
+}
+
+.kalinga-intro > strong { display: inline-block; margin-bottom: .3rem; }
+.chair-reflections { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 1rem 2rem; margin-top: 1.25rem; }
+.chair-reflections > div > p:first-child { margin-top: 0; }
+.preparation-highlight { font: 700 clamp(1.4rem, 2.5vw, 2rem)/1.1 var(--display); }
+.preparation-highlight strong { display: block; margin-bottom: .3rem; color: var(--gold); font-size: clamp(2.5rem, 5vw, 4.5rem); }
+.preparation-highlight span { display: block; }
+.reflection-source { color: var(--muted); font-size: .75rem; line-height: 1.4; }
+.chair-quote { margin: 1rem 0; padding-inline-start: .8rem; border-inline-start: 2px solid var(--gold); }
+.chair-quote blockquote { margin: 0; }
+.chair-quote blockquote p { margin: 0; }
+.chair-quote figcaption { margin-top: .3rem; color: var(--muted); font-size: .75rem; line-height: 1.4; }
+.chairs-reading { margin-top: 1.25rem; padding-block: .8rem; border-block: 1px solid var(--gold); }
+.chairs-reading h3 { color: var(--muted); font: .8rem/1.4 var(--mono); }
+.chairs-reading p { margin-top: .4rem; }
+.chairs-reading a { color: var(--gold); font: 700 clamp(1.4rem, 2.5vw, 2rem)/1.15 var(--display); }
+.chairs-byline { color: var(--muted); font-size: .8125rem; line-height: 1.4; }
+.community-photo-caption .chair-quote { margin: 0 0 .65rem; text-align: start; }
+.story .community-photos .wrap { max-height: none; }
+.story .community-photos .community-photo-grid { height: clamp(14rem, 50svh, 30rem); }
+
+@media (max-width: 46rem) {
+  .chair-reflections { grid-template-columns: 1fr; }
+  .story #pythonasia-reflections .wrap { font-size: .875rem; line-height: 1.4; }
+  .preparation-highlight strong { font-size: 2.75rem; }
+}
+
+@media (max-height: 30rem) and (orientation: landscape) {
+  .story #pythonasia-reflections .chair-reflections,
+  .story #pythonasia-reflections .chairs-reading { grid-column: 1 / -1; }
+  .story .pythonasia-recap .program-metrics { grid-column: 1 / -1; }
+  .story .pythonasia-recap .program-metrics strong { font-size: 3rem; }
 }
