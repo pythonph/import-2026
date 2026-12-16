@@ -423,7 +423,8 @@ footer p a { color: var(--paper); }
 .event-counts { color: #c3cfee; font: .85rem/1.4 var(--mono); }
 .event-program { font-size: .875rem; line-height: 1.4; }
 .registrant-note { color: var(--muted); font-size: .8125rem; line-height: 1.4; }
-.yearlong-credit { color: #485570; border-top: 1px solid var(--rule-on-light); padding-top: .75rem; font-size: .875rem; }
+.yearlong-credit { color: var(--muted); border-top: 1px solid var(--rule); padding-top: .75rem; font-size: .875rem; }
+#yearlong-events .wrap > p strong { color: var(--gold); }
 
 @media (max-width: 46rem) {
   #numbers .overview-numbers { gap: .9rem .75rem; }
@@ -456,10 +457,6 @@ footer p a { color: var(--paper); }
 .chapter-opener h2,
 .story .chapter-opener h2 { font: 700 clamp(2.5rem, min(12vw, 17svh), 9rem)/.92 var(--display); }
 .chapter-opener h2 span { display: block; }
-.timeline-event { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; min-width: 0; }
-.timeline-role { max-width: 100%; padding: .15em .5em; border: 1px solid var(--rule-on-light); color: #485570; font: 400 .7rem/1.35 var(--mono); }
-.timeline-role.organized { color: var(--ink); background: var(--gold); border-color: var(--gold); }
-
 /* PythonAsia's original Kalinga palette; intentionally local to this chapter. */
 .kalinga-chapter { --kalinga-cream: #fff9f2; --kalinga-paper: #fff4e6; --kalinga-clay: #bd4b06; --kalinga-earth: #84400f; --kalinga-muted: #7c5e3b; --kalinga-rule: #cbb292; position: relative; isolation: isolate; }
 .kalinga-opening { background: var(--kalinga-cream); }
