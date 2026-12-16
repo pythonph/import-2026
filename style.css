@@ -100,6 +100,8 @@ main section, footer { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .crew div { border-top: 1px solid var(--rule); padding-top: .8rem; }
 .crew dt { color: var(--gold); font-weight: 650; }
 .crew dd { margin: .25rem 0 0; color: var(--muted); }
+#people .leadership-link { margin-top: .2rem; font: .8125rem/1.35 var(--mono); }
+#people .leadership-link a { color: var(--gold); }
 .conference-stats { max-inline-size: 42rem; }
 .conference-stats div { border-color: var(--rule-on-light); }
 .conference-stats strong { color: var(--ink); }
