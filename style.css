@@ -111,14 +111,15 @@ main section, footer { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .pythonasia-recap dl.program-metrics strong { color: var(--gold); font: 700 clamp(3.5rem, 8vw, 6rem)/.95 var(--display); }
 .committee-name, .crew dd.committee-name { color: var(--gold); }
 #pythonasia-crew .crew dd.committee-name { color: var(--paper); }
-.sponsorship-result { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 1.25rem 3rem; margin-top: 1.6rem; }
-.sponsorship-result .sponsorship-achievement { margin: 0; font: 700 clamp(1.75rem, 3vw, 2.5rem)/1.1 var(--display); }
-.sponsorship-achievement strong { display: block; color: var(--gold); font-size: clamp(5rem, 12vw, 10rem); line-height: .9; white-space: nowrap; }
-.sponsorship-achievement > span { display: block; }
-.sponsorship-context .sponsorship-impact { margin: 0; }
-.sponsorship-context .sponsorship-method { color: var(--muted); font-size: .9375rem; }
-.sponsorship-credit { max-inline-size: none; border-top: 1px solid var(--rule); padding-top: .8rem; margin-top: 1.6rem; color: var(--muted); }
-.sponsorship-support { display: block; margin-top: .35rem; font-size: .85em; }
+#pythonasia-sponsorship .sponsorship-hook { max-inline-size: 28ch; font-size: clamp(3rem, 6vw, 5.5rem); line-height: .92; }
+.sponsorship-result { margin-top: .4rem; }
+.sponsorship-result .sponsorship-achievement { margin: 0; font: 700 clamp(1.75rem, 3vw, 2.5rem)/1.05 var(--display); }
+.sponsorship-achievement strong { display: block; color: var(--kalinga-clay); font-size: clamp(6rem, 15vw, 11rem); line-height: .8; white-space: nowrap; }
+.sponsorship-achievement > span { display: block; margin-top: .2rem; }
+.sponsorship-impact { max-inline-size: 34ch; margin: .75rem 0 0; color: var(--kalinga-earth); font: 700 clamp(1.6rem, 3vw, 2.5rem)/1.12 var(--display); }
+.sponsorship-credit { max-inline-size: none; border-top: 1px solid var(--kalinga-rule); padding-top: .7rem; margin-top: 1.1rem; color: var(--kalinga-muted); font-size: .875rem; line-height: 1.4; }
+.sponsorship-credit p { margin: 0; }
+.sponsorship-support { display: block; margin-top: .3rem; font-size: .9em; line-height: 1.35; }
 .community-photos h2 { font-size: clamp(2rem, 5vw, 4.5rem); }
 .community-photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
 .community-photo-grid a { display: flex; min-width: 0; min-height: 0; justify-content: center; }
@@ -267,30 +268,31 @@ footer p a { color: var(--paper); }
 }
 
 @media (max-width: 46rem) {
-  .story #pythonasia-sponsorship h2 { font-size: clamp(2rem, 5svh, 3.5rem); }
-  .story #pythonasia-sponsorship .sponsorship-result { gap: .85rem; margin-top: 1rem; }
-  .story #pythonasia-sponsorship .sponsorship-achievement { display: flex; align-items: center; gap: 1rem; font-size: 1.5rem; }
-  .story #pythonasia-sponsorship .sponsorship-achievement strong { font-size: clamp(3.5rem, 10svh, 5rem); }
-  .story #pythonasia-sponsorship .sponsorship-credit { margin-top: 1rem; }
+  .story #pythonasia-sponsorship .sponsorship-hook { font-size: clamp(2rem, 5svh, 3.25rem); }
+  .story #pythonasia-sponsorship .sponsorship-result { margin-top: .2rem; }
+  .story #pythonasia-sponsorship .sponsorship-achievement { font-size: 1.5rem; }
+  .story #pythonasia-sponsorship .sponsorship-achievement strong { font-size: clamp(3.75rem, 12svh, 5rem); }
+  .story #pythonasia-sponsorship .sponsorship-impact { margin-top: .45rem; font-size: clamp(1.4rem, 3.5svh, 1.75rem); }
+  .story #pythonasia-sponsorship .sponsorship-credit { margin-top: .7rem; padding-top: .5rem; font-size: .8125rem; }
 }
 
 @media (max-width: 35rem) and (max-height: 40rem) {
   .story #pythonasia-sponsorship:not([hidden]) { padding-top: .5rem; }
   .story #pythonasia-sponsorship .wrap { width: calc(100% - 2rem); font-size: .875rem; line-height: 1.2; }
-  .story #pythonasia-sponsorship .sponsorship-achievement strong { font-size: 3rem; }
-  .story #pythonasia-sponsorship .sponsorship-method { font-size: inherit; }
-  .story #pythonasia-sponsorship .sponsorship-result { gap: .65rem; margin-top: .65rem; }
-  .story #pythonasia-sponsorship .sponsorship-credit { margin-top: .65rem; padding-top: .5rem; font-size: .8125rem; line-height: 1.2; }
+  .story #pythonasia-sponsorship .sponsorship-hook { font-size: 2rem; }
+  .story #pythonasia-sponsorship .sponsorship-achievement strong { font-size: 3.5rem; }
+  .story #pythonasia-sponsorship .sponsorship-result { margin-top: .25rem; }
+  .story #pythonasia-sponsorship .sponsorship-impact { margin-top: .35rem; font-size: 1.25rem; }
+  .story #pythonasia-sponsorship .sponsorship-credit { margin-top: .5rem; padding-top: .4rem; font-size: .75rem; line-height: 1.2; }
 }
 
 @media (max-height: 30rem) and (orientation: landscape) {
-  .story #pythonasia-sponsorship h2 { font-size: 2rem; }
-  .story #pythonasia-sponsorship .sponsorship-result { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 1.5rem; margin-top: .65rem; }
-  .story #pythonasia-sponsorship .sponsorship-achievement { display: block; font-size: 1.5rem; }
+  .story #pythonasia-sponsorship .sponsorship-hook { font-size: 2rem; }
+  .story #pythonasia-sponsorship .sponsorship-result { margin-top: .25rem; }
+  .story #pythonasia-sponsorship .sponsorship-achievement { font-size: 1.25rem; }
   .story #pythonasia-sponsorship .sponsorship-achievement strong { font-size: 4rem; }
-  .story #pythonasia-sponsorship .sponsorship-context { font-size: .875rem; line-height: 1.3; }
-  .story #pythonasia-sponsorship .sponsorship-method { font-size: inherit; }
-  .story #pythonasia-sponsorship .sponsorship-credit { margin-top: .65rem; padding-top: .6rem; font-size: .875rem; line-height: 1.2; }
+  .story #pythonasia-sponsorship .sponsorship-impact { margin-top: .35rem; font-size: 1.25rem; }
+  .story #pythonasia-sponsorship .sponsorship-credit { margin-top: .5rem; padding-top: .4rem; font-size: .75rem; line-height: 1.2; }
 }
 
 @media (max-width: 46rem) {
