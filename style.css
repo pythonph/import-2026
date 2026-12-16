@@ -466,7 +466,6 @@ footer p a { color: var(--paper); }
 .kalinga-opening .chapter-band { background: var(--kalinga-clay); color: var(--kalinga-cream); }
 .kalinga-heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(8rem, .3fr); align-items: center; gap: 1rem 2rem; }
 .kalinga-palayok { display: block; width: 100%; height: auto; max-height: 17rem; object-fit: contain; }
-.kalinga-clean.pythonasia-recap dl.program-metrics strong { color: #ffa218; }
 .kalinga-paper { color-scheme: light; color: var(--ink); background: var(--kalinga-paper); }
 .kalinga-paper > .wrap, .kalinga-paper > .chapter-next { position: relative; z-index: 1; }
 .kalinga-paper .crew div { border-color: var(--kalinga-rule); }
@@ -498,4 +497,110 @@ footer p a { color: var(--paper); }
 @media (max-height: 30rem) and (orientation: landscape) {
   .story .kalinga-opening .kalinga-heading { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) 7rem; }
   .kalinga-palayok { max-height: 8rem; }
+}
+
+#pythonasia-standouts { --pa-orange-1: #bd4b06; --pa-orange-2: #f26d1d; --pa-orange-3: #ffa218; --pa-offwhite-1: #fff9f2; --pa-offwhite-2: #fff4e6; --pa-brown-1: #84400f; --pa-brown-2: #7c5e3b; --pa-brown-3: #b04301; --pa-cream-2: #ffe7d5; --pa-gold-1: #f6d081; background: var(--pa-brown-1); color: var(--pa-offwhite-1); }
+#pythonasia-standouts .wrapped-hook,
+#pythonasia-standouts-more .wrapped-hook { max-inline-size: 28ch; font-size: clamp(3rem, 6vw, 5.5rem); line-height: .92; }
+#pythonasia-standouts .program-metrics { gap: 1rem 2rem; margin-top: 1rem; }
+#pythonasia-standouts .program-metrics div { padding-top: .55rem; border-top-color: var(--pa-orange-3); }
+#pythonasia-standouts .program-metrics dt { color: var(--pa-offwhite-2); font-size: .875rem; line-height: 1.25; }
+#pythonasia-standouts .program-metrics strong { color: var(--pa-gold-1); font-size: clamp(4.5rem, 11vw, 8.5rem); line-height: .8; }
+#pythonasia-standouts .wrapped-highlight { max-inline-size: 60ch; margin-top: .9rem; color: var(--pa-offwhite-2); font-size: clamp(.9375rem, 1.25vw, 1.0625rem); line-height: 1.45; }
+#pythonasia-standouts .wrapped-highlight strong { color: var(--pa-gold-1); }
+#pythonasia-standouts .wrapped-statement,
+#pythonasia-standouts-more .wrapped-statement { max-inline-size: 36ch; margin-top: .55rem; font: 700 clamp(1.4rem, 3vw, 2.25rem)/1.1 var(--display); }
+#pythonasia-standouts .wrapped-statement { color: var(--pa-offwhite-1); }
+#pythonasia-standouts .session-formats { margin-top: .45rem; color: var(--pa-cream-2); font: .8125rem/1.5 var(--mono); }
+.collective-credit { font-size: .875rem; line-height: 1.4; }
+.collective-credit strong { font-weight: 700; }
+#pythonasia-standouts .collective-credit { margin-top: .9rem; padding-top: .55rem; border-top: 1px solid var(--pa-orange-3); color: var(--pa-offwhite-2); }
+#pythonasia-standouts .committee-name { color: var(--pa-cream-2); }
+#pythonasia-standouts .links a { color: var(--pa-offwhite-1); text-decoration-color: var(--pa-orange-2); }
+#pythonasia-standouts .links a:hover { color: var(--pa-cream-2); text-decoration-color: var(--pa-orange-3); }
+#pythonasia-standouts > .chapter-next a { color: var(--pa-offwhite-2); }
+#pythonasia-standouts > .chapter-next a:hover { color: var(--pa-cream-2); }
+
+#pythonasia-standouts-more { color: var(--kalinga-earth); }
+#pythonasia-standouts-more .recap-metrics { gap: .75rem 1.5rem; margin-block: .85rem 0; }
+#pythonasia-standouts-more .recap-metrics div { gap: .25rem; padding-top: .45rem; }
+#pythonasia-standouts-more .recap-metrics dt { order: 1; color: var(--kalinga-earth); font-size: .8125rem; line-height: 1.25; }
+#pythonasia-standouts-more .recap-metrics strong { color: var(--kalinga-clay); font-size: clamp(2.25rem, 5vw, 4rem); line-height: .9; }
+#pythonasia-standouts-more .wrapped-statement { color: var(--kalinga-earth); }
+#pythonasia-standouts-more .initiatives-title { margin: 1rem 0 0; color: var(--kalinga-clay); font: 700 .875rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+#pythonasia-standouts-more .community-initiatives { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem 2rem; margin: .45rem 0 0; padding: 0; list-style: none; }
+#pythonasia-standouts-more .community-initiatives li { display: grid; grid-template-columns: 1.4rem minmax(0, 1fr); gap: .55rem; align-items: start; padding-top: .5rem; border-top: 1px solid var(--kalinga-rule); }
+#pythonasia-standouts-more .initiative-icon { display: block; width: 1.4rem; height: 1.4rem; margin-top: .15rem; color: var(--kalinga-clay); }
+#pythonasia-standouts-more .initiative-icon svg { display: block; width: 100%; height: 100%; }
+#pythonasia-standouts-more .community-initiatives h4 { margin: 0; color: var(--kalinga-earth); font: 700 clamp(1.05rem, 1.6vw, 1.35rem)/1.15 var(--display); }
+#pythonasia-standouts-more .community-initiatives h4 a { color: inherit; }
+#pythonasia-standouts-more .community-initiatives p { margin: .15rem 0 0; color: var(--kalinga-muted); font-size: .8125rem; line-height: 1.35; }
+#pythonasia-standouts-more .collective-credit { margin-top: .85rem; padding-top: .5rem; border-top: 1px solid var(--kalinga-rule); color: var(--kalinga-muted); }
+
+@media (max-width: 46rem) {
+  #pythonasia-standouts .wrapped-hook,
+  #pythonasia-standouts-more .wrapped-hook { font-size: clamp(2rem, 5svh, 3.25rem); }
+  #pythonasia-standouts .program-metrics { gap: .75rem 1.25rem; }
+  #pythonasia-standouts .program-metrics strong { font-size: clamp(3.75rem, 13vw, 6rem); }
+  #pythonasia-standouts .wrapped-highlight { margin-top: .7rem; font-size: .9375rem; line-height: 1.4; }
+  #pythonasia-standouts .wrapped-statement,
+  #pythonasia-standouts-more .wrapped-statement { margin-top: .5rem; font-size: 1.5rem; }
+  #pythonasia-standouts .session-formats { font-size: .75rem; }
+  #pythonasia-standouts .collective-credit,
+  #pythonasia-standouts-more .collective-credit { margin-top: .65rem; padding-top: .45rem; font-size: .8125rem; line-height: 1.35; }
+  #pythonasia-standouts-more .recap-metrics { gap: .65rem 1rem; margin-top: .65rem; }
+  #pythonasia-standouts-more .recap-metrics strong { font-size: clamp(2rem, 6vw, 3rem); }
+  #pythonasia-standouts-more .recap-metrics dt { font-size: .75rem; }
+  #pythonasia-standouts-more .initiatives-title { margin-top: .75rem; font-size: .75rem; }
+  #pythonasia-standouts-more .community-initiatives { gap: .5rem 1rem; margin-top: .35rem; }
+  #pythonasia-standouts-more .community-initiatives h4 { font-size: 1.05rem; }
+  #pythonasia-standouts-more .community-initiatives p { font-size: .75rem; }
+}
+
+@media (max-width: 35rem) and (max-height: 40rem) {
+  #pythonasia-standouts .wrapped-hook,
+  #pythonasia-standouts-more .wrapped-hook { font-size: 2rem; }
+  #pythonasia-standouts .program-metrics { gap: .5rem .75rem; margin-top: .55rem; }
+  #pythonasia-standouts .program-metrics strong { font-size: clamp(3rem, 15vw, 4rem); }
+  #pythonasia-standouts .program-metrics dt { font-size: .75rem; }
+  #pythonasia-standouts .wrapped-highlight { font-size: .8125rem; line-height: 1.35; }
+  #pythonasia-standouts .wrapped-statement,
+  #pythonasia-standouts-more .wrapped-statement { font-size: 1.25rem; }
+  #pythonasia-standouts .session-formats { font-size: .6875rem; }
+  #pythonasia-standouts .collective-credit,
+  #pythonasia-standouts-more .collective-credit { font-size: .75rem; line-height: 1.25; }
+  #pythonasia-standouts-more .recap-metrics strong { font-size: clamp(1.875rem, 10vw, 2.5rem); }
+  #pythonasia-standouts-more .recap-metrics dt { font-size: .6875rem; }
+  #pythonasia-standouts-more .initiatives-title { margin-top: .55rem; font-size: .6875rem; }
+  #pythonasia-standouts-more .community-initiatives { gap: .35rem .75rem; }
+  #pythonasia-standouts-more .community-initiatives li { grid-template-columns: 1.1rem minmax(0, 1fr); gap: .35rem; padding-top: .35rem; }
+  #pythonasia-standouts-more .initiative-icon { width: 1.1rem; height: 1.1rem; }
+  #pythonasia-standouts-more .community-initiatives h4 { font-size: .9375rem; }
+  #pythonasia-standouts-more .community-initiatives p { font-size: .6875rem; line-height: 1.25; }
+}
+
+@media (max-height: 30rem) and (orientation: landscape) {
+  #pythonasia-standouts .wrap,
+  #pythonasia-standouts-more .wrap { display: block; }
+  #pythonasia-standouts .wrapped-hook,
+  #pythonasia-standouts-more .wrapped-hook { max-inline-size: none; font-size: 2rem; }
+  #pythonasia-standouts .program-metrics { gap: .5rem 1.5rem; margin-top: .35rem; }
+  #pythonasia-standouts .program-metrics strong { font-size: 3.5rem; }
+  #pythonasia-standouts .program-metrics dt { font-size: .75rem; }
+  #pythonasia-standouts .wrapped-highlight { margin-top: .35rem; font-size: .8125rem; line-height: 1.3; }
+  #pythonasia-standouts .wrapped-statement,
+  #pythonasia-standouts-more .wrapped-statement { margin-top: .3rem; font-size: 1.25rem; }
+  #pythonasia-standouts .session-formats { margin-top: .25rem; font-size: .6875rem; }
+  #pythonasia-standouts .collective-credit,
+  #pythonasia-standouts-more .collective-credit { margin-top: .45rem; padding-top: .35rem; font-size: .75rem; line-height: 1.25; }
+  #pythonasia-standouts .links { margin-top: .4rem; }
+  #pythonasia-standouts-more .recap-metrics { gap: .4rem 1rem; margin-top: .35rem; }
+  #pythonasia-standouts-more .recap-metrics strong { font-size: 2rem; }
+  #pythonasia-standouts-more .recap-metrics dt { font-size: .6875rem; }
+  #pythonasia-standouts-more .initiatives-title { margin-top: .45rem; font-size: .6875rem; }
+  #pythonasia-standouts-more .community-initiatives { gap: .35rem 1.25rem; margin-top: .25rem; }
+  #pythonasia-standouts-more .community-initiatives li { grid-template-columns: 1.1rem minmax(0, 1fr); gap: .35rem; padding-top: .3rem; }
+  #pythonasia-standouts-more .initiative-icon { width: 1.1rem; height: 1.1rem; }
+  #pythonasia-standouts-more .community-initiatives h4 { font-size: .9rem; }
+  #pythonasia-standouts-more .community-initiatives p { font-size: .6875rem; line-height: 1.2; }
 }
