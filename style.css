@@ -100,6 +100,12 @@ main section, footer { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .crew div { border-top: 1px solid var(--rule); padding-top: .8rem; }
 .crew dt { color: var(--gold); font-weight: 650; }
 .crew dd { margin: .25rem 0 0; color: var(--muted); }
+.conference-stats { max-inline-size: 42rem; }
+.conference-stats div { border-color: var(--rule-on-light); }
+.conference-stats strong { color: var(--ink); }
+.pythonasia-recap .crew { gap: 1rem 2rem; }
+.committee-name, .crew dd.committee-name { color: var(--gold); }
+#pythonasia-crew .crew dd.committee-name { color: var(--paper); }
 .sponsorship-result { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 1.25rem 3rem; margin-top: 1.6rem; }
 .sponsorship-result .sponsorship-achievement { margin: 0; font: 700 clamp(1.75rem, 3vw, 2.5rem)/1.1 var(--display); }
 .sponsorship-achievement strong { display: block; color: var(--gold); font-size: clamp(5rem, 12vw, 10rem); line-height: .9; white-space: nowrap; }
@@ -107,7 +113,25 @@ main section, footer { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .sponsorship-context .sponsorship-impact { margin: 0; }
 .sponsorship-context .sponsorship-method { color: var(--muted); font-size: .9375rem; }
 .sponsorship-credit { max-inline-size: none; border-top: 1px solid var(--rule); padding-top: .8rem; margin-top: 1.6rem; color: var(--muted); }
-.sponsorship-credit a { color: var(--gold); }
+.sponsorship-support { display: block; margin-top: .35rem; font-size: .85em; }
+.community-photos h2 { font-size: clamp(2rem, 5vw, 4.5rem); }
+.community-photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.community-photo-grid a { display: flex; min-width: 0; min-height: 0; justify-content: center; }
+.community-photo-grid img { display: block; width: 100%; height: auto; object-fit: contain; }
+.community-photo-caption { max-inline-size: none; color: var(--muted); }
+.story .community-photos .wrap { display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; max-height: calc(100svh - 7rem - env(safe-area-inset-bottom)); }
+.story .community-photos .community-photo-grid { min-height: 0; }
+.story .community-photos .community-photo-grid img { min-height: 0; max-height: 100%; }
+@media (orientation: portrait) {
+  .community-photo-grid { grid-template-columns: 1fr; }
+  .story .community-photos .community-photo-grid { grid-template-rows: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-height: 40rem) {
+  .story .community-photos h2 { font-size: 2rem; }
+  .story .community-photos .meta { margin-top: .4rem; }
+  .story .community-photos .community-photo-grid { gap: .5rem; margin-top: .65rem; }
+  .story .community-photos .community-photo-caption { font-size: .875rem; line-height: 1.3; margin-top: .65rem; }
+}
 footer { border-top: 1px solid var(--rule); }
 footer h2 { font-size: clamp(2.65rem, 5vw, 4rem); }
 footer p { color: var(--muted); }
@@ -247,10 +271,11 @@ footer p a { color: var(--paper); }
 
 @media (max-width: 35rem) and (max-height: 40rem) {
   .story #pythonasia-sponsorship:not([hidden]) { padding-top: .5rem; }
-  .story #pythonasia-sponsorship .wrap { width: calc(100% - 2rem); font-size: .875rem; line-height: 1.25; }
+  .story #pythonasia-sponsorship .wrap { width: calc(100% - 2rem); font-size: .875rem; line-height: 1.2; }
   .story #pythonasia-sponsorship .sponsorship-achievement strong { font-size: 3rem; }
   .story #pythonasia-sponsorship .sponsorship-method { font-size: inherit; }
   .story #pythonasia-sponsorship .sponsorship-result { gap: .65rem; margin-top: .65rem; }
+  .story #pythonasia-sponsorship .sponsorship-credit { margin-top: .65rem; padding-top: .5rem; font-size: .8125rem; line-height: 1.2; }
 }
 
 @media (max-height: 30rem) and (orientation: landscape) {
@@ -260,5 +285,57 @@ footer p a { color: var(--paper); }
   .story #pythonasia-sponsorship .sponsorship-achievement strong { font-size: 4rem; }
   .story #pythonasia-sponsorship .sponsorship-context { font-size: .875rem; line-height: 1.3; }
   .story #pythonasia-sponsorship .sponsorship-method { font-size: inherit; }
-  .story #pythonasia-sponsorship .sponsorship-credit { margin-top: .65rem; }
+  .story #pythonasia-sponsorship .sponsorship-credit { margin-top: .65rem; padding-top: .6rem; font-size: .875rem; line-height: 1.2; }
+}
+
+@media (max-width: 46rem) {
+  .story .pythonasia-recap h2 { font-size: clamp(2rem, 5svh, 3.5rem); }
+  .story #pythonasia-crew .wrap { font-size: .875rem; line-height: 1.3; }
+  .story .pythonasia-recap .crew { gap: .75rem 1rem; }
+  .story .pythonasia-recap .conference-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+  .story .pythonasia-recap .conference-stats div { display: block; }
+  .story .pythonasia-recap .conference-stats dt { font-size: .875rem; }
+  .story .pythonasia-recap .conference-stats strong { font-size: clamp(2.5rem, 8vw, 4rem); }
+}
+
+@media (max-width: 35rem) and (max-height: 45rem) {
+  .story .pythonasia-recap:not([hidden]) { padding-top: .5rem; }
+  .story .pythonasia-recap .wrap,
+  .story #pythonasia.pythonasia-recap .wrap { width: calc(100% - 2rem); font-size: .875rem; line-height: 1.25; }
+  .story .pythonasia-recap .crew { margin-top: .75rem; gap: .6rem 1rem; }
+  .story .pythonasia-recap .crew div { padding-top: .4rem; }
+  .story .pythonasia-recap .links { font-size: .8rem; }
+  .story #pythonasia-crew .crew { grid-template-columns: 1fr; }
+  .story #pythonasia-crew .crew dt,
+  .story #pythonasia-crew .crew dd { display: inline; }
+  .story #pythonasia-crew .crew dd::before { content: " — "; }
+  .story #pythonasia-crew .wrap { width: calc(100% - 1.5rem); font-size: clamp(.75rem, 2svh, .875rem); line-height: 1.2; }
+  .story #pythonasia-crew .wrap > p { margin-top: .35rem; }
+  .story #pythonasia-crew .crew { gap: .35rem; }
+}
+
+@media (max-width: 35rem) and (max-height: 37.5rem) {
+  .story .pythonasia-recap .wrap,
+  .story #pythonasia.pythonasia-recap .wrap { font-size: .8125rem; line-height: 1.2; }
+  .story #pythonasia-crew .wrap { font-size: .75rem; line-height: 1.2; }
+  .story .pythonasia-recap h2 { font-size: 1.875rem; }
+  .story .pythonasia-recap .crew { gap: .5rem .75rem; }
+  .story .pythonasia-recap .wrap > p { margin-top: .45rem; }
+  .story .pythonasia-recap .conference-stats { margin-top: .65rem; }
+}
+
+@media (max-height: 30rem) and (orientation: landscape) {
+  .story .pythonasia-recap .wrap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 2rem; font-size: .875rem; line-height: 1.3; }
+  .story .pythonasia-recap h2 { grid-column: 1 / -1; font-size: 2rem; }
+  .story .pythonasia-recap .meta { grid-column: 1 / -1; }
+  .story .pythonasia-recap .wrap > p { margin-top: 0; }
+  .story .pythonasia-recap .crew { grid-column: 1 / -1; margin: 0; gap: .5rem 2rem; }
+  .story .pythonasia-recap .crew div { padding-top: .4rem; }
+  .story .pythonasia-recap .conference-stats { grid-column: 1 / -1; margin: 0; }
+  .story .pythonasia-recap .conference-stats strong { font-size: 2.5rem; }
+  .story .pythonasia-recap .organizer-mark { display: none; }
+  .story #pythonasia-crew #pythonasia-thanks { grid-column: 1 / -1; }
+  .story #pythonasia-crew .wrap { row-gap: .25rem; }
+  .story #pythonasia-crew .crew { font-size: .8125rem; line-height: 1.2; }
+  .story #pythonasia-crew .committee-impact { font-size: .8125rem; line-height: 1.2; }
 }
