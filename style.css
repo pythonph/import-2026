@@ -408,3 +408,92 @@ footer p a { color: var(--paper); }
   .story .pythonasia-recap .program-metrics { grid-column: 1 / -1; }
   .story .pythonasia-recap .program-metrics strong { font-size: 3rem; }
 }
+
+#numbers .overview-numbers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 1.25rem clamp(1rem, 3vw, 2.5rem); }
+#numbers .overview-numbers div { display: grid; grid-template-rows: 1fr auto; align-items: start; gap: .5rem; }
+#numbers .overview-numbers dt { font-size: 1rem; line-height: 1.35; }
+#numbers .overview-numbers dd { margin: 0; }
+#numbers .overview-numbers strong { font-size: clamp(3rem, 6vw, 5rem); }
+#numbers .stat-detail { display: block; margin-top: .25rem; color: var(--muted); font: 500 .8125rem/1.35 var(--mono); }
+.demand-stat { flex-wrap: wrap; gap: .5rem 1rem; }
+.demand-stat strong { font-size: clamp(3rem, 6vw, 5rem); white-space: nowrap; }
+.demand-stat span { flex: 1 1 12rem; max-inline-size: 28ch; }
+.event-counts { color: #c3cfee; font: .85rem/1.4 var(--mono); }
+.event-program { font-size: .875rem; line-height: 1.4; }
+.registrant-note { color: var(--muted); font-size: .8125rem; line-height: 1.4; }
+.yearlong-credit { color: #485570; border-top: 1px solid var(--rule-on-light); padding-top: .75rem; font-size: .875rem; }
+
+@media (max-width: 46rem) {
+  #numbers .overview-numbers { gap: .9rem .75rem; }
+  #numbers .overview-numbers dt { font-size: .875rem; }
+  #numbers .stat-detail { font-size: .75rem; }
+  #numbers .overview-numbers strong { font-size: clamp(2.5rem, 9vw, 4rem); }
+}
+
+@media (max-width: 35rem) {
+  #numbers .overview-numbers { gap: .75rem .6rem; }
+  #numbers .overview-numbers div { gap: .35rem; padding-top: .45rem; }
+  #numbers .overview-numbers dt { font-size: .8125rem; line-height: 1.25; }
+  #numbers .stat-detail { margin-top: .15rem; font-size: .6875rem; line-height: 1.25; }
+  #numbers .overview-numbers strong { font-size: clamp(2rem, 11vw, 2.75rem); }
+}
+
+@media (max-height: 30rem) and (orientation: landscape) {
+  #numbers .overview-numbers { gap: .5rem 1.25rem; }
+  #numbers .overview-numbers strong { font-size: 2.5rem; }
+  #numbers .overview-numbers dt { font-size: .8125rem; }
+  #numbers .stat-detail { font-size: .6875rem; line-height: 1.25; }
+}
+
+.chapter-band { max-inline-size: none; margin: 0 0 1.25rem; padding: .65rem 1rem; background: var(--ink); color: var(--gold); font: 700 clamp(1.25rem, 3vw, 2.1rem)/1.1 var(--display); }
+.story .wrap > p.chapter-band { margin-top: 0; }
+.chapter-opening-layout { row-gap: 1.25rem; }
+.chapter-opening-layout > .chapter-band { grid-column: 1 / -1; margin-bottom: 0; }
+.chapter-opener { min-height: 100svh; display: grid; align-content: center; color-scheme: light; background: var(--gold); color: var(--ink); }
+.chapter-opener .chapter-signature { margin: 0 0 clamp(1.5rem, 5svh, 3rem); font: .75rem/1.4 var(--mono); }
+.chapter-opener h2,
+.story .chapter-opener h2 { font: 700 clamp(2.5rem, min(12vw, 17svh), 9rem)/.92 var(--display); }
+.chapter-opener h2 span { display: block; }
+.timeline-event { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; min-width: 0; }
+.timeline-role { max-width: 100%; padding: .15em .5em; border: 1px solid var(--rule-on-light); color: #485570; font: 400 .7rem/1.35 var(--mono); }
+.timeline-role.organized { color: var(--ink); background: var(--gold); border-color: var(--gold); }
+
+/* PythonAsia's original Kalinga palette; intentionally local to this chapter. */
+.kalinga-chapter { --kalinga-cream: #fff9f2; --kalinga-paper: #fff4e6; --kalinga-clay: #bd4b06; --kalinga-earth: #84400f; --kalinga-muted: #7c5e3b; --kalinga-rule: #cbb292; position: relative; isolation: isolate; }
+.kalinga-opening { background: var(--kalinga-cream); }
+.kalinga-opening .chapter-band { background: var(--kalinga-clay); color: var(--kalinga-cream); }
+.kalinga-heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(8rem, .3fr); align-items: center; gap: 1rem 2rem; }
+.kalinga-palayok { display: block; width: 100%; height: auto; max-height: 17rem; object-fit: contain; }
+.kalinga-clean.pythonasia-recap dl.program-metrics strong { color: #ffa218; }
+.kalinga-paper { color-scheme: light; color: var(--ink); background: var(--kalinga-paper); }
+.kalinga-paper > .wrap, .kalinga-paper > .chapter-next { position: relative; z-index: 1; }
+.kalinga-paper .crew div { border-color: var(--kalinga-rule); }
+.kalinga-paper .crew dt { color: var(--kalinga-earth); }
+.kalinga-paper .crew dd { color: var(--kalinga-muted); }
+.kalinga-paper .committee-name,
+.kalinga-paper .preparation-highlight strong,
+.kalinga-paper .recap-metrics strong,
+.kalinga-paper .chairs-reading a,
+.kalinga-paper .community-photo-subtitle { color: var(--kalinga-clay); }
+#pythonasia-crew.kalinga-paper .crew dd.committee-name { color: var(--ink); }
+.kalinga-paper .recap-metrics div { border-color: var(--kalinga-rule); }
+.kalinga-paper .reflection-source,
+.kalinga-paper .chair-quote figcaption,
+.kalinga-paper .chairs-reading h3,
+.kalinga-paper .chairs-byline,
+.kalinga-paper .community-photo-caption { color: var(--kalinga-muted); }
+.kalinga-paper .chair-quote { border-color: var(--kalinga-clay); }
+.kalinga-paper .chairs-reading { border: 0; padding-top: 2rem; }
+.kalinga-paper .community-photo-grid a { padding: .3rem; background: var(--kalinga-cream); border: 1px solid var(--kalinga-rule); align-items: center; }
+/* A small abstract weave at the outside edge, never beneath the text. */
+.kalinga-woven::before { content: ""; position: absolute; inset: 0 auto 0 0; width: min(2vw, .75rem); pointer-events: none; background-color: #ead6bb; background-image: repeating-linear-gradient(0deg, transparent 0 5px, #84400f22 5px 7px), repeating-linear-gradient(90deg, transparent 0 5px, #84400f22 5px 7px); }
+
+@media (max-width: 46rem) {
+  .kalinga-heading { grid-template-columns: minmax(0, 1fr) 5.5rem; gap: .75rem; }
+  .kalinga-palayok { max-height: 8rem; }
+}
+
+@media (max-height: 30rem) and (orientation: landscape) {
+  .story .kalinga-opening .kalinga-heading { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) 7rem; }
+  .kalinga-palayok { max-height: 8rem; }
+}

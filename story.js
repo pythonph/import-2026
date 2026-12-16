@@ -1,7 +1,6 @@
 // The same chapters remain a scrollable document without JavaScript.
 const cover = document.querySelector(".hero");
-const slides = [cover, ...document.querySelectorAll("main > section:not(.timeline)"),
-  ...document.querySelectorAll("main > .timeline"), document.querySelector("#coverage")];
+const slides = [cover, ...document.querySelectorAll("main > section"), document.querySelector("#coverage")];
 const controls = document.querySelector(".story-controls");
 const previous = document.querySelector("#previous");
 const advance = document.querySelector("#advance");
