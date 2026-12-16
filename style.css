@@ -120,24 +120,6 @@ main section, footer { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .sponsorship-credit { max-inline-size: none; border-top: 1px solid var(--kalinga-rule); padding-top: .7rem; margin-top: 1.1rem; color: var(--kalinga-muted); font-size: .875rem; line-height: 1.4; }
 .sponsorship-credit p { margin: 0; }
 .sponsorship-support { display: block; margin-top: .3rem; font-size: .9em; line-height: 1.35; }
-.community-photos h2 { font-size: clamp(2rem, 5vw, 4.5rem); }
-.community-photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
-.community-photo-grid a { display: flex; min-width: 0; min-height: 0; justify-content: center; }
-.community-photo-grid img { display: block; width: 100%; height: auto; object-fit: contain; }
-.community-photo-caption { max-inline-size: none; color: var(--muted); }
-.story .community-photos .wrap { display: grid; grid-template-rows: auto auto auto minmax(0, 1fr) auto; max-height: calc(100svh - 7rem - env(safe-area-inset-bottom)); }
-.story .community-photos .community-photo-grid { min-height: 0; }
-.story .community-photos .community-photo-grid img { min-height: 0; max-height: 100%; }
-@media (orientation: portrait) {
-  .community-photo-grid { grid-template-columns: 1fr; }
-  .story .community-photos .community-photo-grid { grid-template-rows: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-height: 40rem) {
-  .story .community-photos h2 { font-size: 2rem; }
-  .story .community-photos .meta { margin-top: .4rem; }
-  .story .community-photos .community-photo-grid { gap: .5rem; margin-top: .65rem; }
-  .story .community-photos .community-photo-caption { font-size: .875rem; line-height: 1.3; margin-top: .65rem; }
-}
 footer { border-top: 1px solid var(--rule); }
 footer h2 { font-size: clamp(2.65rem, 5vw, 4rem); }
 footer p { color: var(--muted); }
@@ -355,9 +337,6 @@ footer p a { color: var(--paper); }
 .feedback-note { color: #485570; font: .75rem/1.4 var(--mono); }
 .conference-acknowledgments { font-size: .9375rem; line-height: 1.4; }
 .conference-acknowledgments p { margin-top: .5rem; }
-.community-photo-subtitle { margin-top: .5rem; color: var(--gold); font-size: clamp(1rem, 2vw, 1.4rem); line-height: 1.2; }
-.community-photo-caption p { max-inline-size: none; margin: 0; }
-.community-photo-caption p + p { margin-top: .4rem; }
 
 @media (max-width: 46rem) {
   .story .pythonasia-recap .recap-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem 1rem; }
@@ -374,8 +353,6 @@ footer p a { color: var(--paper); }
   .story .pythonasia-recap .recap-metrics strong { font-size: 2rem; }
   .story .pythonasia-recap .feedback-note,
   .story .pythonasia-recap .conference-acknowledgments { grid-column: 1 / -1; }
-  .story .community-photos .community-photo-subtitle { font-size: 1rem; margin-top: .35rem; }
-  .story .community-photos .community-photo-caption { font-size: .75rem; line-height: 1.2; }
 }
 
 .kalinga-intro > strong { display: inline-block; margin-bottom: .3rem; }
@@ -394,9 +371,6 @@ footer p a { color: var(--paper); }
 .chairs-reading p { margin-top: .4rem; }
 .chairs-reading a { color: var(--gold); font: 700 clamp(1.4rem, 2.5vw, 2rem)/1.15 var(--display); }
 .chairs-byline { color: var(--muted); font-size: .8125rem; line-height: 1.4; }
-.community-photo-caption .chair-quote { margin: 0 0 .65rem; text-align: start; }
-.story .community-photos .wrap { max-height: none; }
-.story .community-photos .community-photo-grid { height: clamp(14rem, 50svh, 30rem); }
 
 @media (max-width: 46rem) {
   .chair-reflections { grid-template-columns: 1fr; }
@@ -470,8 +444,7 @@ footer p a { color: var(--paper); }
 .kalinga-paper .committee-name,
 .kalinga-paper .preparation-highlight strong,
 .kalinga-paper .recap-metrics strong,
-.kalinga-paper .chairs-reading a,
-.kalinga-paper .community-photo-subtitle { color: var(--kalinga-clay); }
+.kalinga-paper .chairs-reading a { color: var(--kalinga-clay); }
 #pythonasia-crew.kalinga-paper .crew dd.committee-name { color: var(--ink); }
 .kalinga-paper .recap-metrics div { border-color: var(--kalinga-rule); }
 .kalinga-paper .reflection-source,
@@ -481,7 +454,6 @@ footer p a { color: var(--paper); }
 .kalinga-paper .community-photo-caption { color: var(--kalinga-muted); }
 .kalinga-paper .chair-quote { border-color: var(--kalinga-clay); }
 .kalinga-paper .chairs-reading { border: 0; padding-top: 2rem; }
-.kalinga-paper .community-photo-grid a { padding: .3rem; background: var(--kalinga-cream); border: 1px solid var(--kalinga-rule); align-items: center; }
 /* A small abstract weave at the outside edge, never beneath the text. */
 .kalinga-woven::before { content: ""; position: absolute; inset: 0 auto 0 0; width: min(2vw, .75rem); pointer-events: none; background-color: #ead6bb; background-image: repeating-linear-gradient(0deg, transparent 0 5px, #84400f22 5px 7px), repeating-linear-gradient(90deg, transparent 0 5px, #84400f22 5px 7px); }
 
@@ -600,29 +572,27 @@ footer p a { color: var(--paper); }
 }
 
 #pythonasia { color: var(--kalinga-earth); background: var(--kalinga-cream); }
-#pythonasia .pythonasia-reveal { display: grid; grid-template-columns: minmax(0, 1fr) minmax(8rem, 14rem); align-items: center; gap: .5rem 2.25rem; margin-top: .65rem; }
+#pythonasia .pythonasia-reveal { display: grid; grid-template-columns: minmax(0, max-content) 6rem; align-items: center; gap: .5rem 2rem; margin-top: .75rem; }
 #pythonasia .pythonasia-reveal-copy { min-width: 0; }
 #pythonasia h2 { margin: 0; max-inline-size: none; color: var(--kalinga-earth); font-size: clamp(2.25rem, 4.2vw, 4rem); line-height: .95; }
 #pythonasia .meta { margin-top: .35rem; color: var(--kalinga-muted); font-size: .8125rem; line-height: 1.35; }
 #pythonasia .pythonasia-lead { margin: 0; color: var(--kalinga-muted); font: 700 clamp(1.1rem, 2vw, 1.5rem)/1.1 var(--display); }
-#pythonasia .pythonasia-count { margin: .05rem 0 0; max-inline-size: none; line-height: .78; }
-#pythonasia .pythonasia-count strong { display: block; color: var(--kalinga-clay); font: 700 clamp(6.5rem, 15vw, 12rem)/.78 var(--display); letter-spacing: -.02em; white-space: nowrap; }
+#pythonasia .pythonasia-count { margin: .1rem 0 0; max-inline-size: none; line-height: .9; }
+#pythonasia .pythonasia-count strong { display: block; color: var(--kalinga-clay); font: 700 clamp(7rem, 14vw, 11rem)/.9 var(--display); letter-spacing: -.02em; white-space: nowrap; }
 #pythonasia .pythonasia-kicker { margin: .05rem 0 0; max-inline-size: none; color: var(--kalinga-earth); font: 700 clamp(1.6rem, 3vw, 2.4rem)/1.05 var(--display); }
-#pythonasia .pythonasia-palayok { width: 100%; max-width: 14rem; max-height: clamp(7rem, 21vh, 13rem); justify-self: end; align-self: center; }
+#pythonasia .pythonasia-palayok { width: auto; height: auto; max-width: 6rem; max-height: 7rem; justify-self: center; align-self: center; }
 #pythonasia .pythonasia-supporting { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem 1.25rem; margin: .85rem 0 0; }
 #pythonasia .pythonasia-supporting div { display: flex; flex-direction: column; gap: .1rem; border-top: 1px solid var(--kalinga-rule); padding-top: .4rem; }
-#pythonasia .pythonasia-supporting dt { order: 1; color: var(--kalinga-muted); font-size: .78rem; line-height: 1.25; }
+#pythonasia .pythonasia-supporting dt { order: 1; color: var(--kalinga-muted); font-size: .8125rem; line-height: 1.3; }
 #pythonasia .pythonasia-supporting dd { margin: 0; }
 #pythonasia .pythonasia-supporting strong { display: block; color: var(--kalinga-earth); font: 700 clamp(1.7rem, 3.2vw, 2.6rem)/.95 var(--display); white-space: nowrap; }
-#pythonasia .pythonasia-note { margin: .35rem 0 0; color: var(--kalinga-muted); font: .7rem/1.35 var(--mono); }
-#pythonasia .pythonasia-theme { margin: .7rem 0 0; max-inline-size: 48ch; color: var(--kalinga-muted); font-size: .9375rem; line-height: 1.4; }
+#pythonasia .pythonasia-note { margin: .35rem 0 0; color: var(--kalinga-muted); font: .75rem/1.4 var(--mono); }
+#pythonasia .pythonasia-theme { margin: .7rem 0 0; max-inline-size: none; color: var(--kalinga-muted); font-size: .9375rem; line-height: 1.4; }
 #pythonasia .pythonasia-theme strong { display: block; color: var(--kalinga-clay); font: 700 clamp(1.45rem, 2.6vw, 2.05rem)/1.1 var(--display); }
-#pythonasia .pythonasia-acknowledgments { margin-top: .8rem; color: var(--kalinga-muted); font-size: .8125rem; line-height: 1.4; }
+#pythonasia .pythonasia-acknowledgments { margin-top: .65rem; color: var(--kalinga-muted); font-size: .875rem; line-height: 1.4; }
 #pythonasia .pythonasia-acknowledgments p { margin: 0; max-inline-size: none; }
 #pythonasia .pythonasia-acknowledgments p + p { margin-top: .2rem; }
 #pythonasia .pythonasia-acknowledgments strong { color: var(--kalinga-earth); font-weight: 700; }
-#pythonasia .pythonasia-acknowledgments a { color: var(--kalinga-clay); }
-#pythonasia .pythonasia-acknowledgments a:hover { color: var(--kalinga-earth); }
 #pythonasia .pythonasia-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: .35rem 1.25rem; margin-top: .5rem; }
 #pythonasia .pythonasia-footer .links { margin: 0; column-gap: 1.1rem; font-size: .8125rem; line-height: 1.35; }
 #pythonasia .pythonasia-footer .links a { color: var(--kalinga-clay); }
@@ -634,7 +604,7 @@ footer p a { color: var(--paper); }
   #pythonasia .pythonasia-lead { margin-top: 0; }
   #pythonasia .pythonasia-count strong { font-size: clamp(5rem, 13vw, 9.5rem); }
   #pythonasia .pythonasia-kicker { font-size: clamp(1.35rem, 2.5vw, 1.85rem); }
-  #pythonasia .pythonasia-palayok { max-height: 10.5rem; }
+  #pythonasia .pythonasia-palayok { max-height: 6rem; }
   #pythonasia .pythonasia-supporting { margin-top: .6rem; }
   #pythonasia .pythonasia-supporting strong { font-size: clamp(1.45rem, 2.8vw, 2rem); }
   #pythonasia .pythonasia-theme { margin-top: .55rem; }
@@ -644,21 +614,21 @@ footer p a { color: var(--paper); }
 }
 
 @media (max-width: 46rem) {
-  #pythonasia .pythonasia-reveal { grid-template-columns: minmax(0, 1fr) minmax(4.5rem, 22vw); gap: .5rem 1rem; align-items: center; margin-top: .5rem; }
+  #pythonasia .pythonasia-reveal { grid-template-columns: minmax(0, 1fr) 3.5rem; gap: .5rem 1rem; align-items: center; margin-top: .65rem; }
   #pythonasia h2 { font-size: clamp(2rem, 6vw, 3rem); }
   #pythonasia .pythonasia-lead { margin-top: 0; font-size: 1.15rem; }
-  #pythonasia .pythonasia-count strong { font-size: clamp(5.75rem, 18vw, 8.5rem); }
+  #pythonasia .pythonasia-count strong { font-size: clamp(6.5rem, 24vw, 8rem); }
   #pythonasia .pythonasia-kicker { font-size: clamp(1.35rem, 4.5vw, 1.85rem); }
-  #pythonasia .pythonasia-palayok { max-width: 8rem; max-height: clamp(5rem, 14svh, 8.5rem); }
+  #pythonasia .pythonasia-palayok { max-width: 3.5rem; max-height: 4rem; }
   #pythonasia .pythonasia-supporting { gap: .55rem .9rem; margin-top: .65rem; }
-  #pythonasia .pythonasia-supporting dt { font-size: .72rem; }
+  #pythonasia .pythonasia-supporting dt { font-size: .8125rem; }
   #pythonasia .pythonasia-supporting strong { font-size: clamp(1.65rem, 6vw, 2.3rem); }
-  #pythonasia .pythonasia-note { font-size: .6875rem; }
+  #pythonasia .pythonasia-note { font-size: .75rem; }
   #pythonasia .pythonasia-theme { margin-top: .6rem; font-size: .875rem; line-height: 1.35; }
   #pythonasia .pythonasia-theme strong { font-size: clamp(1.3rem, 4.8vw, 1.7rem); }
-  #pythonasia .pythonasia-acknowledgments { margin-top: .6rem; font-size: .8rem; line-height: 1.35; }
+  #pythonasia .pythonasia-acknowledgments { margin-top: .6rem; font-size: .8125rem; line-height: 1.4; }
   #pythonasia .pythonasia-footer { margin-top: .35rem; gap: .25rem 1rem; }
-  #pythonasia .pythonasia-footer .links { font-size: .75rem; column-gap: .85rem; }
+  #pythonasia .pythonasia-footer .links { font-size: .8125rem; column-gap: .85rem; }
   #pythonasia-reflections .chair-reflections { gap: .75rem 1.5rem; }
 }
 
@@ -701,4 +671,51 @@ footer p a { color: var(--paper); }
   #pythonasia .pythonasia-acknowledgments p + p { margin-top: 0; }
   #pythonasia .pythonasia-footer { grid-area: footer; margin: 0; }
   #pythonasia .pythonasia-footer .links { font-size: .7rem; }
+}
+
+/* A warm, photo-led close to the PythonAsia chapter. */
+#pythonasia-community .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: .8rem; text-align: center; }
+#pythonasia-community h2 { color: var(--kalinga-earth); font-size: clamp(2.25rem, 4.5vw, 4.5rem); }
+#pythonasia-community .community-photo-primary { margin: 0; min-width: 0; }
+#pythonasia-community .community-photo-primary a { display: inline-block; max-width: 100%; vertical-align: top; }
+#pythonasia-community .community-photo-primary img { display: block; width: auto; height: auto; max-width: 100%; max-height: min(46svh, 32rem); margin-inline: auto; object-fit: contain; }
+#pythonasia-community .community-photo-caption { color: var(--kalinga-earth); }
+#pythonasia-community .chair-quote { max-width: 50rem; margin: 0 auto; padding: 0; border: 0; text-align: center; }
+#pythonasia-community .chair-quote blockquote { font: italic 700 clamp(1.25rem, 2vw, 1.75rem)/1.2 var(--display); }
+#pythonasia-community .chair-quote p { max-inline-size: none; margin: 0; }
+#pythonasia-community .chair-quote figcaption { margin-top: .35rem; font-size: .8125rem; }
+#pythonasia-community .community-thanks { max-inline-size: none; margin: .65rem 0 0; color: var(--kalinga-clay); font: 700 clamp(1.35rem, 2.5vw, 2rem)/1.1 var(--display); }
+#pythonasia-community .links { justify-content: center; max-inline-size: none; margin: .25rem 0 0; font-size: .8125rem; }
+
+/* Recognize the crew alongside a closer community portrait. */
+#pythonasia-crew .wrap { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: .8rem 2rem; align-items: center; }
+#pythonasia-crew .crew-intro { min-width: 0; }
+#pythonasia-crew h2 { font-size: clamp(2rem, 3.5vw, 3.25rem); }
+#pythonasia-crew .crew-intro p { margin-top: .55rem; }
+#pythonasia-crew .crew-special-thanks { font-size: .875rem; line-height: 1.4; }
+#pythonasia-crew .crew-special-thanks strong { color: var(--kalinga-earth); }
+#pythonasia-crew .crew-special-thanks a { color: var(--kalinga-clay); }
+#pythonasia-crew .crew-photo { min-width: 0; margin: 0; text-align: center; }
+#pythonasia-crew .crew-photo a { display: inline-block; max-width: 100%; vertical-align: top; }
+#pythonasia-crew .crew-photo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 32svh; object-fit: contain; }
+#pythonasia-crew .crew { grid-column: 1 / -1; margin: 0; }
+#pythonasia-crew .wrap > .links { grid-column: 1 / -1; margin: 0; }
+
+@media (max-width: 46rem) {
+  #pythonasia-community .wrap { gap: .75rem; }
+  #pythonasia-community .community-photo-primary img { max-height: 34svh; }
+  #pythonasia-community .chair-quote blockquote { font-size: 1.4rem; }
+  #pythonasia-community .links { column-gap: 1rem; }
+  #pythonasia-crew .wrap { grid-template-columns: minmax(0, 1fr); gap: .65rem; }
+  #pythonasia-crew h2 { font-size: 2rem; }
+  #pythonasia-crew .crew-special-thanks { font-size: .8125rem; line-height: 1.3; }
+  #pythonasia-crew .crew-photo img { max-height: 16svh; }
+  #pythonasia-crew .crew { gap: .5rem 1rem; font-size: .8125rem; line-height: 1.25; }
+  #pythonasia-crew .crew div { padding-top: .35rem; }
+  #pythonasia-reflections .chairs-reading { padding-top: 1rem; }
+}
+
+@media (max-height: 45rem) and (min-width: 46.001rem) {
+  #pythonasia-community .wrap { gap: .65rem; }
+  #pythonasia-community .community-photo-primary img { max-height: 44svh; }
 }
